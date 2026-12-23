@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://clover-notebook.github.io/IDE_website/">
+<a href="https://clover-notebook.net/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/header-dark.svg">
     <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/header-light.svg" alt="CLOVER Notebook" width="100%">
@@ -13,9 +13,9 @@
 
 Open the page, write C, run it. Nothing to install, no account, and your code stays on your computer.
 
-<a href="https://clover-notebook.github.io/IDE_website/"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/open-clover.svg" alt="Open Clover" height="48"></a>
+<a href="https://clover-notebook.net/"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/open-clover.svg" alt="Open Clover" height="48"></a>
 
-[Source code](https://github.com/clover-notebook/IDE_website) · [Report a problem](https://github.com/clover-notebook/IDE_website/issues) · [MIT License](https://github.com/clover-notebook/IDE_website/blob/main/LICENSE)
+[Source code](https://github.com/clover-notebook/website-ide) · [Report a problem](https://github.com/clover-notebook/website-ide/issues) · [MIT License](https://github.com/clover-notebook/website-ide/blob/main/LICENSE)
 
 </div>
 
@@ -69,11 +69,11 @@ The first build downloads about 29 MB of compiler files. After that, Clover can 
 
 ## Take part
 
-Clover is free and open source. [Report a bug or suggest an idea](https://github.com/clover-notebook/IDE_website/issues), or read [how the code is organized](https://github.com/clover-notebook/IDE_website/blob/main/AGENTS.md) before you open a pull request.
+Clover is free and open source. [Report a bug or suggest an idea](https://github.com/clover-notebook/website-ide/issues), or read [how the code is organized](https://github.com/clover-notebook/website-ide/blob/main/AGENTS.md) before you open a pull request.
 
 | Repository | What it contains |
 | --- | --- |
-| [IDE_website](https://github.com/clover-notebook/IDE_website) | The Clover web IDE and its documentation |
+| [website-ide](https://github.com/clover-notebook/website-ide) | The Clover web IDE and its documentation |
 | [.github](https://github.com/clover-notebook/.github) | This welcome page |
 
 <br>

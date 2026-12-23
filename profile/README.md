@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://clover-notebook.net/">
+<a href="https://ide.clover-notebook.net/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/header-dark.svg">
     <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/header-light.svg" alt="CLOVER Notebook" width="100%">
@@ -13,7 +13,7 @@
 
 Open the page, write C, run it. Nothing to install, no account, and your code stays on your computer.
 
-<a href="https://clover-notebook.net/"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/open-clover.svg" alt="Open Clover" height="48"></a>
+<a href="https://ide.clover-notebook.net/"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/open-clover.svg" alt="Open Clover" height="48"></a>
 
 [Source code](https://github.com/clover-notebook/website-ide) · [Report a problem](https://github.com/clover-notebook/website-ide/issues) · [MIT License](https://github.com/clover-notebook/website-ide/blob/main/LICENSE)
 

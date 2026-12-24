@@ -1,52 +1,119 @@
 <div align="center">
 
-<a href="https://ide.clover-notebook.net/">
+<a href="https://clover-notebook.net/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/header-dark.svg">
-    <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/header-light.svg" alt="CLOVER Notebook" width="100%">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/banner-dark-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/banner-light-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/banner-dark.webp">
+    <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/banner-light.webp" alt="Clover Notebook: write C/C++ and run it in your browser. clover-notebook.net" width="100%">
   </picture>
 </a>
 
 <br>
 
-**A complete C development environment that runs in your browser.**
+**Clover Notebook is a complete C/C++ development environment on a web page:**<br>
+editor, Clang compiler, terminal, notebooks and more than 20 libraries.<br>
+It’s free and open source, with nothing to install and no account.
 
-Open the page, write C, run it. Nothing to install, no account, and your code stays on your computer.
+<a href="https://clover-notebook.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/visit-website-dark.svg"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/visit-website-light.svg" alt="Visit the website" height="48"></picture></a>
+&nbsp;
+<a href="https://ide.clover-notebook.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/start-coding-dark.svg"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/start-coding-light.svg" alt="Start coding" height="48"></picture></a>
 
-<a href="https://ide.clover-notebook.net/"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/open-clover.svg" alt="Open Clover" height="48"></a>
-
-[Source code](https://github.com/clover-notebook/website-ide) · [Report a problem](https://github.com/clover-notebook/website-ide/issues) · [MIT License](https://github.com/clover-notebook/website-ide/blob/main/LICENSE)
+[Features](https://clover-notebook.net/#features) · [Libraries](https://clover-notebook.net/#libraries) · [Download](https://clover-notebook.net/get.html) · [Why?](https://clover-notebook.net/story.html)
 
 </div>
 
+## Notebooks, for C
+
+Write text, C and results in one document, and run it piece by piece. Change a number, run that cell again, and the chart follows.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/notebook-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/notebook-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/notebook.webp">
+  <img src="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/notebook-light.webp" alt="A notebook with text, a cell of C and a chart of six clovers. A number is changed, the cell runs again and the clovers get more leaves." width="100%">
+</picture>
+
+## Projects with many files
+
+Press Run on the file with `main`. Clover Notebook finds the other `.c` files that the program needs and links them. The result appears beside your code.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/run-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/run-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/run.webp">
+  <img src="https://raw.githubusercontent.com/clover-notebook/website-homepage/c4691b139125016ac2236aaea8f2a8eda7d3c1eb36cfa424cadddbafe1c48ebc/site/media/run-light.webp" alt="A C project with several files. Pressing Run compiles it, and a pattern of clovers appears beside the code." width="100%">
+</picture>
+
+## And there’s more
+
+- **Follow a program step by step,** forwards or backwards, with its call stack and the value of each variable.
+- **Use libraries in one click:** SQLite, raylib, SDL3, neural networks and more. Write the `#include` and press Run.
+- **Work with GitHub:** open a repository, edit it and commit without leaving the page.
+- **Make it yours,** with light and dark themes, your own colors and your choice of fonts.
+
+[See everything it can do](https://clover-notebook.net/#features)
+
+## Your code stays with you
+
+Programs are compiled and run in your browser, and your files are saved there as you type. Your code only leaves your computer if you connect your own GitHub account.
+
+## Repositories
+
+| Repository | What’s in it |
+| --- | --- |
+| [website-ide](https://github.com/clover-notebook/website-ide) | The online IDE |
+| [web-ide-libraries](https://github.com/clover-notebook/web-ide-libraries) | The C libraries and their documentation |
+| [website-homepage](https://github.com/clover-notebook/website-homepage) | The website and its ASCII animations |
+
+Found a bug or have an idea? [Open an issue](https://github.com/clover-notebook/website-ide/issues). Want to help? Start with [how the code is organized](https://github.com/clover-notebook/website-ide/blob/main/AGENTS.md).
+
+## For the curious
+
+The technical details, for those who want them.
+
+<details>
+<summary><b>Compiler and C standards</b></summary>
+
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/project-dark.webp">
-  <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/project-light.webp" alt="A C project with several folders open in Clover, with the program's output in the terminal" width="100%">
-</picture>
+- Clang 22 runs in the browser and builds WebAssembly programs (wasm32-wasi).
+- C90, C99, C11 and C17, with or without the GNU extensions. C17 is the default. C++ and C23 aren’t available yet.
+- You choose the optimization level, extra warnings, the program’s arguments and how long it may run.
+- The first build downloads about 29 MB of compiler files. After that, building also works offline.
 
-## Built for real C projects
+</details>
 
-Clover brings a compiler, an editor and analysis tools together in one page. It is made for projects with many files and folders, the way you would work in a desktop IDE.
+<details>
+<summary><b>Editor and analysis tools</b></summary>
 
-- **Compile with Clang 22.** Choose C90, C99, C11 or C17, set the optimization level and warnings, and link several source files into one program.
-- **Edit with confidence.** Code completion, function signatures, go to definition, references, a rename that shows every change first, and formatting with clang-format.
-- **See what your code does.** Follow a program step by step, watch variables, measure code coverage and find slow functions.
-- **Use the terminal.** Programs can ask for input while they run, and can read the other files in your project.
-- **Start with libraries included.** cJSON, stb_ds, raymath and plotting are ready to use, along with parts of raylib and SDL3 for 2D graphics.
-- **Make it yours.** Light, dark and Monokai Soft themes, with your own colors on top.
+<br>
 
-## Notebooks, in C
+- Completion, function signatures, go to definition, find references and formatting with clang-format.
+- A rename that covers all connected files and shows every change first.
+- Code coverage, a profiler, variable watches and a step-by-step visualizer.
+- All of them are explained in the [IDE’s README](https://github.com/clover-notebook/website-ide#readme).
 
-A `.ccnb` notebook mixes text, C code and results in one document. Run one cell or all of them, plot your data, and keep the output with the code.
+</details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/notebook-dark.webp">
-  <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/notebook-light.webp" alt="A Clover notebook where a C code cell draws two curves on a chart" width="100%">
-</picture>
+<details>
+<summary><b>Libraries</b></summary>
 
-Paste this into a code cell to draw your first chart:
+<br>
+
+- SQLite, KANN, miniaudio, stb, cJSON, KISS FFT, TinySoundFont, microui, raymath and Unity are compiled from their original source.
+- raylib and SDL3 are subsets: they cover a part of their 2D functions.
+- Clover Notebook adds small headers of its own for charts, pictures, sound and statistics.
+- [Documentation of every library](https://github.com/clover-notebook/web-ide-libraries/blob/main/docs/README.md) · [Add your own library](https://github.com/clover-notebook/website-ide/blob/main/docs/libraries.md)
+
+</details>
+
+<details>
+<summary><b>The notebook format</b></summary>
+
+<br>
+
+A `.ccnb` file is plain JSON with the text, the code and its results. Its format is [documented](https://github.com/clover-notebook/website-ide/blob/main/docs/ccnb.md). Paste this into a code cell to draw your first chart:
 
 ```c
 #include "plot.h"
@@ -55,34 +122,47 @@ for (int x = -10; x <= 10; x++)
     plot("x squared", x, x * x);
 ```
 
-## Your code stays with you
+</details>
 
-Clover compiles and runs your programs inside the browser, so your source code is never sent to a server. Your work is saved in that browser as you type. Clearing the site's data deletes it, so choose **File → Export workspace ZIP** to keep a backup.
+<details>
+<summary><b>Storage and browser limits</b></summary>
 
-The first build downloads about 29 MB of compiler files. After that, Clover can also work offline.
+<br>
 
-## Good to know
+- Files are stored in the browser. Clearing the site’s data deletes them, so export a ZIP or sync with a private GitHub repository to keep a copy.
+- Threads, signals and direct access to hardware aren’t available in a browser. A desktop app, written in Rust, is planned for those.
 
-- Clover supports C only for now. C++ is planned for later, and C23 is on hold until its library is complete.
-- Programs run as WebAssembly, so threads, signals and direct access to your hardware are not available.
-- A desktop app is planned once the web version is ready.
+</details>
 
-## Take part
+<details>
+<summary><b>Build it yourself</b></summary>
 
-Clover is free and open source. [Report a bug or suggest an idea](https://github.com/clover-notebook/website-ide/issues), or read [how the code is organized](https://github.com/clover-notebook/website-ide/blob/main/AGENTS.md) before you open a pull request.
+<br>
 
-| Repository | What it contains |
-| --- | --- |
-| [website-ide](https://github.com/clover-notebook/website-ide) | The Clover web IDE and its documentation |
-| [.github](https://github.com/clover-notebook/.github) | This welcome page |
+With Git, Node.js 24 and npm:
+
+```sh
+git clone https://github.com/clover-notebook/website-ide.git
+cd website-ide
+npm ci
+npm run dev
+```
+
+It’s built with Clang and LLVM, WASI libc, CodeMirror and React, among others. Their licenses are in the [third-party notices](https://ide.clover-notebook.net/third-party/notices.txt).
+
+</details>
 
 <br>
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/icon-on-dark.svg">
-  <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/icon-on-light.svg" alt="" height="40">
-</picture>
+<a href="https://clover-notebook.net/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/icon-on-dark.svg">
+    <img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/icon-on-light.svg" alt="Clover Notebook website" height="40">
+  </picture>
+</a>
+
+[clover-notebook.net](https://clover-notebook.net/) · [MIT License](https://github.com/clover-notebook/website-ide/blob/main/LICENSE)
 
 </div>

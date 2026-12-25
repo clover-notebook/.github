@@ -13,6 +13,7 @@
 
 **Clover Notebook is a complete C/C++ development environment on a web page:**<br>
 editor, Clang compiler, terminal, notebooks and more than 20 libraries.<br>
+It runs **every version of C, from C90 to C23,** and of C++, from C++98 to C++26.<br>
 It’s free and open source, with nothing to install and no account.
 
 <a href="https://clover-notebook.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/visit-website-dark.svg"><img src="https://raw.githubusercontent.com/clover-notebook/.github/main/profile/images/visit-website-light.svg" alt="Visit the website" height="48"></picture></a>
@@ -73,12 +74,14 @@ Found a bug or have an idea? [Open an issue](https://github.com/clover-notebook/
 The technical details, for those who want them.
 
 <details>
-<summary><b>Compiler and C standards</b></summary>
+<summary><b>Compiler, and every version of C and C++</b></summary>
 
 <br>
 
 - Clang 22 runs in the browser and builds WebAssembly programs (wasm32-wasi).
-- C90, C99, C11 and C17, with or without the GNU extensions. C17 is the default. C++ and C23 aren’t available yet.
+- **C:** C90, C99, C11, C17 and C23, with or without the GNU extensions. C17 is what a new user starts with, and one click changes it.
+- **C++:** C++98, C++03, C++11, C++14, C++17, C++20, C++23 and C++26, with or without the GNU extensions. C++23 is the default.
+- C23 comes with its new library functions. [C23_compat](https://github.com/S-L-A-K-E-R/C23_compat) adds the ones that the C library still lacks. The IDE’s README lists [what doesn’t work yet](https://github.com/clover-notebook/website-ide#compiler-settings).
 - You choose the optimization level, extra warnings, the program’s arguments and how long it may run.
 - The first build downloads about 29 MB of compiler files. After that, building also works offline.
 
@@ -130,7 +133,8 @@ for (int x = -10; x <= 10; x++)
 <br>
 
 - Files are stored in the browser. Clearing the site’s data deletes them, so export a ZIP or sync with a private GitHub repository to keep a copy.
-- Threads, signals and direct access to hardware aren’t available in a browser. A desktop app, written in Rust, is planned for those.
+- Threads work in C23 and C++, and take turns on one processor core. Signals and `setjmp` need C23 or C++ too.
+- Direct access to hardware isn’t available in a browser. A desktop app, written in Rust, is planned for what a browser can’t do.
 
 </details>
 

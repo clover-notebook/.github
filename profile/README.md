@@ -96,7 +96,7 @@ The technical details, for those who want them. They are about the online IDE, e
 - Clang 22 runs in the browser and builds WebAssembly programs (wasm32-wasi).
 - **C:** C90, C99, C11, C17 and C23, with or without the GNU extensions. C17 is what a new user starts with, and one click changes it.
 - **C++:** C++98, C++03, C++11, C++14, C++17, C++20, C++23 and C++26, with or without the GNU extensions. C++23 is the default.
-- C23 comes with its new library functions. [C23_compat](https://github.com/S-L-A-K-E-R/C23_compat) adds the ones that the C library still lacks. The IDE’s README lists [what doesn’t work yet](https://github.com/clover-notebook/website-ide#compiler-settings).
+- C23 comes with its new library functions. [C23_compat](https://github.com/S-L-A-K-E-R/C23_compat) adds the ones that the C library still lacks. The IDE’s guide lists [what doesn’t work yet](https://github.com/clover-notebook/website-ide/blob/main/docs/compiler.md#compiler-settings).
 - You choose the optimization level, extra warnings, the program’s arguments and how long it may run.
 - The first build downloads about 29 MB of compiler files. After that, building also works offline.
 
@@ -110,7 +110,7 @@ The technical details, for those who want them. They are about the online IDE, e
 - Completion, function signatures, go to definition, find references and formatting with clang-format.
 - A rename that covers all connected files and shows every change first.
 - Code coverage, a profiler, variable watches and a step-by-step visualizer.
-- All of them are explained in the [IDE’s README](https://github.com/clover-notebook/website-ide#readme).
+- All of them are explained in the [guide of the IDE](https://github.com/clover-notebook/website-ide/blob/main/docs/README.md).
 
 </details>
 
@@ -158,7 +158,7 @@ for (int x = -10; x <= 10; x++)
 
 <br>
 
-The [desktop app’s README](https://github.com/clover-notebook/desktop-ide#build-it-yourself) says how to build the app. For the online IDE, with Git, Node.js 24 and npm:
+The desktop app has [a page about building it](https://github.com/clover-notebook/desktop-ide/blob/main/docs/build.md). For the online IDE, with Git, Node.js 24 and npm:
 
 ```sh
 git clone https://github.com/clover-notebook/website-ide.git
